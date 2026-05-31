@@ -31,7 +31,7 @@
 
 以下は訂正リスト・バージョンアップの情報です. 間違いがあればこのファイルを訂正していきます. 
 
-- [授業資料 ver2]()
+- [授業資料 ver2](https://masataka123.github.io/2026_tohoku_Chern_class/material/東北大学授業資料_2026_0526_ver2.pdf)
 内容を追加したものは[岩井のホームページ](https://masataka123.github.io/blog3/sub2/)でもアップロードしてます.
 
 # 授業の板書の画像のpdf
